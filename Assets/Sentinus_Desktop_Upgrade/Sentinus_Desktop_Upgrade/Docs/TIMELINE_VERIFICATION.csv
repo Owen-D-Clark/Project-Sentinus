@@ -1,0 +1,22 @@
+MET_s,Event,State
+0.0,+Y wing,STOWED
+0.0,-Y wing,STOWED
+0.0,AOCS mode,OFF
+0.0,Antenna,STOWED
+0.0,Eclipse,False
+0.0,Pointing,NADIR
+300.0,AOCS mode,DETUMBLE
+600.0,Antenna,DEPLOYED
+900.0,AOCS mode,NOMINAL
+1300.0,+Y wing,DEPLOYING
+1330.0,+Y wing,DEPLOYED
+1400.0,-Y wing,DEPLOYING
+1430.0,-Y wing,DEPLOYED
+1980.0,Eclipse,True
+4000.0,Eclipse,False
+4300.0,AOCS mode,SLEW
+4400.0,AOCS mode,NOMINAL
+4400.0,Pointing,TARGET_TRACK
+4700.0,AOCS mode,SLEW
+4700.0,Pointing,NADIR
+4800.0,AOCS mode,NOMINAL
